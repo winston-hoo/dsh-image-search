@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "On-demand Image Search",
+    "description": "Calls DeepSeek image search only when you explicitly send /image-search with one attached image. Ordinary chat never triggers it."
+  }
+}

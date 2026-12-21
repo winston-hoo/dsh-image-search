@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "按需图片搜索",
+    "description": "只有你主动发送 /image-search 并附上 1 张图片时，才会调用 DeepSeek 图片搜索；普通聊天不会触发本插件。"
+  }
+}
